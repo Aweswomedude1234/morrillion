@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://morrillion.vercel.app/sitemap.xml
