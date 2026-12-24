@@ -1,6 +1,7 @@
 import CONFIG from './config.js'
 
-export const POINTS = [0, 10, 25, 50, 100]
+// Curated tiers 1-4 score 10/30/60/85. Tier 5 (100) is awarded live when nobody else has given that deep answer today.
+export const POINTS = [0, 10, 30, 60, 85, 100]
 
 export function normalize(s) {
   return String(s)
@@ -100,7 +101,12 @@ export function dailyPrompts(key = todayKey()) {
 // ---------- share text ----------
 export function shareText({ results, total, label, url }) {
   const squares = results.map(r => CONFIG.tierEmoji[r.tier]).join('')
-  return `${CONFIG.name} ${label} — ${total} pts ${CONFIG.icon}\n${squares}\n${rankFor(total).title}\n${url}`
+  return `${CONFIG.name} ${label} · ${total} pts · ${Math.round(total * CONFIG.world.perPoint).toLocaleString()} ${CONFIG.world.unit} ${CONFIG.icon}\n${squares}\n${rankFor(total).title}\n${url}`
+}
+export function unlimitedPrompts() { return pickPrompts((Math.random() * 2 ** 31) | 0, CONFIG.dailyCount) }
+export function uid() {
+  try { let u = localStorage.getItem(CONFIG.slug + ':uid'); if (!u) { u = Math.random().toString(36).slice(2, 12) + Date.now().toString(36); localStorage.setItem(CONFIG.slug + ':uid', u) } return u }
+  catch { return 'anon' + Math.random().toString(36).slice(2, 10) }
 }
 export function rankFor(total) {
   let rank = CONFIG.ranks[0]

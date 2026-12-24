@@ -4,11 +4,8 @@ import CONFIG from './config.js'
 import App from './App.jsx'
 import './styles.css'
 
-// Visitor + custom-event analytics. Turn on "Web Analytics" for the project in the Vercel dashboard.
-inject()
-
+inject() // Vercel Web Analytics: visitors + custom events
 const root = document.documentElement
 for (const [k, v] of Object.entries(CONFIG.colors)) root.style.setProperty(`--${k}`, v)
-document.title = `${CONFIG.name} · ${CONFIG.tagline}`
-
+document.title = `${CONFIG.name} · ${CONFIG.subtitle.toLowerCase()}`
 createRoot(document.getElementById('root')).render(<App />)
