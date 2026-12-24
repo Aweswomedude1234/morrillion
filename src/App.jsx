@@ -402,7 +402,7 @@ function Room({ view, party, leave }) {
               </div>
             )
           })}
-          {view.phase === 'playing' && <div className={`bomb ${remain < 3000 ? 'hot' : ''}`} key={view.holder}><span>{CONFIG.party.bombIcon}</span><i style={{ '--p': Math.min(1, remain / 14000) }} /></div>}
+          {view.phase === 'playing' && <div className={`bomb ${remain < 3000 ? 'hot' : ''}`} key={view.holder}><span>{CONFIG.party.bombIcon}</span><i style={{ '--p': Math.min(1, remain / 18000) }} /></div>}
           {view.phase === 'lobby' && <div className="center-msg">{players.length < 2 ? 'Waiting for players…' : view.quick ? `Starting in ${auto || '…'}s` : view.isHost ? 'Start when everyone’s in' : 'Waiting for the host to start'}</div>}
           {view.phase === 'over' && <div className="center-msg big">{view.winner ? `🏆 ${view.winner} wins!` : 'Game over'}</div>}
         </div>

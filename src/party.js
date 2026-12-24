@@ -9,7 +9,7 @@ const ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ'
 export const makeCode = () => Array.from({ length: 4 }, () => ALPHABET[Math.floor(Math.random() * ALPHABET.length)]).join('')
 const peerId = code => `${CONFIG.slug}-pp-${code.toUpperCase()}`
 export const START_HEARTS = 2, MAX_HEARTS = 3, PEARLS_FOR_HEART = 3
-const fuseFor = passes => Math.max(6000, 14000 - passes * 500)
+const fuseFor = passes => Math.max(7000, 18000 - passes * 600)
 
 export class Party {
   constructor({ name, onState, onError, onReject }) {
@@ -127,7 +127,7 @@ export class Party {
     if (this.alive().length <= 1) return this.finish()
     this.newPrompt()
     const from = s.holder
-    if (who.out) this.passFrom(from, true); else s.deadline = Date.now() + fuseFor(0) + 1500
+    this.passFrom(from, true); s.deadline = Date.now() + fuseFor(0) + 1500
     s.pop = Date.now()
     this.emit()
   }
