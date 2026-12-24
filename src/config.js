@@ -1,8 +1,8 @@
-// Buckillion: a daily deep-cut trivia climb for Columbus campus life.
+// Morrillion: a daily deep-cut trivia climb for Columbus campus life.
 // Answers: "Canonical Name|alias|alias". Tiers: 1 = obvious ... 4 = deep cut.
 export default {
-  slug: 'buckillion',
-  name: 'Buckillion',
+  slug: 'morrillion',
+  name: 'Morrillion',
   icon: '📚',
   tagline: 'Daily deep-cut trivia for Buckeye country',
   launchDate: '2026-12-24',
