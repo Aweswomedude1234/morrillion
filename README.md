@@ -1,6 +1,6 @@
-# Scarlet Stacks
+# Buckillion
 
-Daily deep-cut trivia for Columbus campus life. A daily, open-answer trivia game: type any valid answer in 25 seconds, and rarer answers score more. Includes peer-to-peer party lobbies (up to 12 players), share cards, streaks and Vercel Analytics.
+Daily deep-cut trivia for Buckeye country. A daily, open-answer trivia game: type any valid answer in 25 seconds, and rarer answers score more. Includes peer-to-peer party lobbies (up to 12 players), share cards, streaks and Vercel Analytics.
 
 Fan-made and unofficial. Uses no university or team logos, mascots, or trademarked marks.
 

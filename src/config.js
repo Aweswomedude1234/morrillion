@@ -1,14 +1,14 @@
-// Scarlet Stacks: a daily deep-cut trivia climb for Columbus campus life.
+// Buckillion: a daily deep-cut trivia climb for Columbus campus life.
 // Answers: "Canonical Name|alias|alias". Tiers: 1 = obvious ... 4 = deep cut.
 export default {
-  slug: 'scarlet-stacks',
-  name: 'Scarlet Stacks',
+  slug: 'buckillion',
+  name: 'Buckillion',
   icon: '📚',
-  tagline: 'Daily deep-cut trivia for Columbus campus life',
+  tagline: 'Daily deep-cut trivia for Buckeye country',
   launchDate: '2026-12-24',
   dailyCount: 7,
   disclaimer: 'Fan-made game. Not affiliated with, sponsored, or endorsed by The Ohio State University. Place and people names appear only as trivia answers.',
-  goalLine: 'Every point climbs you up the Stacks. Reach the roof with 400 points.',
+  goalLine: 'Every point climbs you up the tower. Reach the roof with 400 points.',
   tierNames: ['Miss', 'Freshman', 'Sophomore', 'Senior', 'Super Senior'],
   tierEmoji: ['⬛', '⬜', '🟨', '🟧', '🟥'],
   ranks: [
@@ -16,7 +16,7 @@ export default {
     { min: 100, title: 'Still using the campus map' },
     { min: 200, title: 'Knows the shortcuts' },
     { min: 300, title: 'Tour guide energy' },
-    { min: 400, title: 'Top of the Stacks 📚' },
+    { min: 400, title: 'Top of the tower 📚' },
   ],
   colors: { bg: '#f2f2f2', card: '#ffffff', ink: '#1d1d1d', accent: '#ba0c2f', accent2: '#666666', onAccent: '#ffffff', empty: '#e2e2e2' },
   meter: {
